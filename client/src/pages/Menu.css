@@ -1,0 +1,108 @@
+/* ===========================
+   MENU PAGE
+=========================== */
+
+.menu-page {
+  min-height: 100vh;
+  background: #faf7f2;
+  padding: 60px 8%;
+}
+
+.menu-title {
+  text-align: center;
+  font-size: 3rem;
+  color: #3d2514;
+  margin-bottom: 15px;
+}
+
+.menu-subtitle {
+  text-align: center;
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 50px;
+}
+
+/* ===========================
+   CATEGORY GRID
+=========================== */
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* ===========================
+   CATEGORY CARD
+=========================== */
+
+.menu-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+.menu-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.18);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.menu-content {
+  padding: 20px;
+}
+
+.menu-content h2 {
+  color: #3d2514;
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.menu-content p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.menu-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #d35400;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu-btn:hover {
+  background: #a84300;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 768px) {
+  .menu-title {
+    font-size: 2.3rem;
+  }
+
+  .menu-page {
+    padding: 40px 20px;
+  }
+
+  .menu-card img {
+    height: 180px;
+  }
+}
